@@ -1,0 +1,6 @@
+title,number,start,end,text,similarity
+sample2,2,1296.0400000000002,1298.3600000000001, I hope you understood from this example,0.6491964419330577
+sample2,2,1245.52,1246.1999999999998, This is here,0.6474034173528957
+sample2,2,855.08,855.6, This is written here,0.6371477024444485
+sample2,2,245.3,247.3, This code.,0.6362897018074756
+sample2,2,855.6,856.6800000000001," Understand, this is CSS",0.6353267813709744
